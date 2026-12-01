@@ -1511,7 +1511,7 @@ function renderLeaders() {
   const nomeK = k => { const c = CUR(k); if (c) return [c.short, c.name]; for (const r of ramiAttivi()) { const g = comp[r].find(x => x.chiave === k); if (g) return [g.short, g.name]; } return [k, ""]; };
   const coalK = k => { for (const r of ramiAttivi()) { const g = comp[r].find(x => x.chiave === k); if (g) return g.coal; } const c = CUR(k); return c ? c.coal : "alt"; };
   $("#leaders").innerHTML = `
-    <div class="card-head"><h3>Leader e capigruppo</h3><span class="src">Capigruppo dai dati ufficiali, aggiornati ogni giorno; leader di partito verificati a mano a novembre 2026</span></div>
+    <div class="card-head"><h3>Leader e capigruppo</h3><span class="src">Capigruppo dai dati ufficiali, aggiornati ogni giorno; leader di partito verificati a mano a dicembre 2026</span></div>
     <div class="tbl-scroll"><table>
       <thead><tr><th>Forza politica</th><th>Leader</th><th>Capogruppo alla Camera</th><th>Capogruppo al Senato</th></tr></thead>
       <tbody>${chiavi.map(k => { const [s, n] = nomeK(k), c = CUR(k); return `<tr>
